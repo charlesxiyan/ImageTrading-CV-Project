@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "ac6bad1739912a650228314f754eb35e1c60b767ff77f1fbb008e6ca0d014f2e",
+  "kind": "note",
+  "at": "2026-11-30T20:57:57.024Z",
+  "task": "data-pipeline-charles",
+  "agent": "agentrelay-backfill",
+  "run": "adoption-v1",
+  "done": "Charles's data rebuild: 2016-2025 archive (2,514 sessions, 775 PERMNOs, CRSP CIZ). v1 had biased volume; TAQ filter v3 then v4 (odd lots count in volume only) plus 2016 dual-class symbol fix. v4 bundle built 2026-11-23 (100.3M windows, all validations pass). Mirrored to CV via PRs #6, #7, #8 (merged 2026-11-20).",
+  "evidence": [
+    "PR #6",
+    "PR #7",
+    "PR #8",
+    "memory/STATUS.md"
+  ],
+  "next": "",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}

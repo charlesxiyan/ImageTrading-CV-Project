@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "a67231705b68eca91f59bb99aee3912f749539e74ed0202afb0b63221c945d30",
+  "kind": "note",
+  "at": "2026-11-30T20:57:56.884Z",
+  "task": "hpc-env",
+  "agent": "agentrelay-backfill",
+  "run": "adoption-v1",
+  "done": "NYU HPC environment check script added (jeffery, 2026-11-02) on branch hpc/env-check; not merged to main.",
+  "evidence": [
+    "ed8f257",
+    "hpc_envcheck.sh"
+  ],
+  "next": "",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}

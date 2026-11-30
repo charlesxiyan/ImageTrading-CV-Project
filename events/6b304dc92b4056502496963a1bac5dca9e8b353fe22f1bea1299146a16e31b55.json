@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "6b304dc92b4056502496963a1bac5dca9e8b353fe22f1bea1299146a16e31b55",
+  "kind": "note",
+  "at": "2026-11-30T20:57:57.293Z",
+  "task": "bigdata-course",
+  "agent": "agentrelay-backfill",
+  "run": "adoption-v1",
+  "done": "Big Data course deliverable (jeffery): Spark JDBC pipeline for 2023-03-06..17 in a separate private repo; bars identical to pandas pipeline; 4-page report on Overleaf; code packaged as project_data_ingestion. Due 2026-11-20. Repo changes not committed per log.",
+  "evidence": [
+    "memory/log/jeffery.md"
+  ],
+  "next": "",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}
