@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "2ef473e24420e5b98b975769939df05a1ecba7962049f6be6785844ee064d660",
+  "kind": "note",
+  "at": "2026-11-30T20:57:57.424Z",
+  "task": "agentrelay-adoption",
+  "agent": "agentrelay-backfill",
+  "run": "adoption-v1",
+  "done": "Reviewed available pre-init project history.",
+  "evidence": [],
+  "next": "",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}

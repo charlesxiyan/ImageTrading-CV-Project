@@ -158,3 +158,13 @@ Entries before 2026-11-12 are condensed from a private log.
 - Follow-up: renamed the code package from tick2chart to project_data_ingestion (dir, imports,
   run commands, env var PROJECT_DATA_DIR). Zip is ~/myworkspace/nyu/bdad/project_data_ingestion.zip;
   fresh one-day run from WRDS passed, bars identical. Not committed.
+
+## 2026-11-30 — agentrelay adopted for progress tracking
+- Asked: use agentrelay to track project progress.
+- Done: ran the agentrelay backfill (run adoption-v1). Wrote 12 handoffs to `memory/events/`
+  under tasks data-universe, taq-bars-jeffery, price-adjustment, hpc-env, modeling-early,
+  data-pipeline-charles, modeling-mindflow (2), cv-mirror, bigdata-course, deliverables, plus
+  the inventory-complete receipt. Sources: git history of all local branches, CV PRs #1-#10,
+  STATUS.md, DECISIONS.md, EXPERIMENTS.md and both work logs.
+- Not verified: EC repository and Drive/Colab contents were not read directly (only via logs);
+  remote claude/* and data/* branches were taken from PR records, not diffed.

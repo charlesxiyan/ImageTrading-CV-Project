@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "8addc2f76619deb1b80052f3008b2c7f1ba028bc01e8d601fc6db1e5793fd313",
+  "kind": "note",
+  "at": "2026-11-30T20:57:57.359Z",
+  "task": "deliverables",
+  "agent": "agentrelay-backfill",
+  "run": "adoption-v1",
+  "done": "Deliverables: CV presentation Dec 10, report Dec 18. 3-slide deck and short roadmap made 2026-11-28 (charles). Open: agree on one dataset/label/evaluation protocol; WRDS license question for TAQ-derived bars on Colab unresolved; pretrained ResNet-18/DINOv2 and OHLC vs candlestick comparison status to confirm against MindFlow.",
+  "evidence": [
+    "fae5f47",
+    "memory/STATUS.md"
+  ],
+  "next": "Finalize slides after 6g/6f wording update; draft report.",
+  "blocked": "WRDS license question unanswered.",
+  "claim": "",
+  "value": ""
+}

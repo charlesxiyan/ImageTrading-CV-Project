@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "3c73f5fcdfdbc78247b95222c3ea8d418a1463a4e503b1a33ac015780ea04456",
+  "kind": "note",
+  "at": "2026-11-30T20:57:56.815Z",
+  "task": "price-adjustment",
+  "agent": "agentrelay-backfill",
+  "run": "adoption-v1",
+  "done": "Known gap: examples.py window code does not follow the CLAUDE.md price adjustment policy (ignores cash dividends, divides by absolute cfacpr). Charles's pipeline handles adjustment per window (CIZ distributions rule, DECISIONS 2026-11-16).",
+  "evidence": [
+    "CLAUDE.md",
+    "memory/STATUS.md",
+    "memory/DECISIONS.md"
+  ],
+  "next": "Fix examples.py only if jeffery's pipeline is revived.",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}

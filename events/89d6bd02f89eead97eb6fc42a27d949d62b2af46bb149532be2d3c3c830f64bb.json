@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "89d6bd02f89eead97eb6fc42a27d949d62b2af46bb149532be2d3c3c830f64bb",
+  "kind": "note",
+  "at": "2026-11-30T20:57:57.159Z",
+  "task": "modeling-mindflow",
+  "agent": "agentrelay-backfill",
+  "run": "adoption-v1",
+  "done": "Step6g regularization ablation (2026-11-29, run regularize_20261129_211409): regularizers do not help; ensemble of 3 seeds slightly better (AUC 0.6898, ll 0.6276). Seed noise ~0.001 log loss, so 6f compact/quarter 'worse' calls are within training noise. EMA variant broken; ema_bn fix pending rerun.",
+  "evidence": [
+    "b37eab6",
+    "memory/log/charles.md"
+  ],
+  "next": "Charles reruns ema_bn with same RUN_ID; rewrite 6f wording in roadmap/slides; open EC PR for 6g.",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}
