@@ -444,3 +444,8 @@ Asked: redo the comparison experiments as a step-by-step argument (1 daily + pre
 - Did: default VARIANTS cut to five (ema, adamw_10, drop_75, seed_1, seed_2); seeds kept as training-noise floor with checks vs pure_all; ens5 label dynamic. regularize.py 2026-11-29.1. Smoke run OK. Pushed EC branch mindflow/regularization (bf539f0). Replaced Drive notebook and code/regularize.py.
 - Answered: L2 is covered by adamw (decoupled weight decay); classic coupled L2 and L1 offered as optional extra variants, recommended not adding before the default five run. Awaiting Charles.
 - Not verified: real-data 6g run (not started; A100 unavailable).
+
+## 2026-11-29 evening (6g results)
+- 6g run regularize_20261129_211409 finished (val 2023, 5m). pure_all 0.6894/0.6278; seed+1 0.6895/0.6284 (tied/tied); seed+2 0.6889/0.6287 (tied/worse +0.0009); AdamW wd10 0.6890/0.6279 (worse -0.0003/tied); drop 0.75 0.6890/0.6285 (worse/worse); ens of pure_all+2 seeds 0.6898/0.6276 (AUC better +0.0005, ll tied; vs HGB43 AUC tied, ll better -0.0011). Gap train-vs-val log loss ~0.021, regularizers 0.020.
+- Finding: seed alone moves log loss up to 0.0009 and the day bootstrap calls it significant (it ignores training randomness). So 6f's compact +0.0010 / quarter +0.0008 log loss are within training noise; proposed to Charles to rewrite 6f as "tied within training noise" in roadmap + slides (awaiting his answer).
+- EMA variant was broken (log loss 0.73, AUC rising): averaged BN running stats kept ~31%/10% of start values. Added ema_bn (warm-up decay, weights only, BN stats recomputed on 200 train batches before each eval). Smoke OK. EC branch 2dc96c3; Drive notebook + regularize.py replaced. Charles to rerun with RUN_ID=regularize_20261129_211409 (only ema_bn trains).
