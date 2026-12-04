@@ -168,3 +168,11 @@ Entries before 2026-11-12 are condensed from a private log.
   STATUS.md, DECISIONS.md, EXPERIMENTS.md and both work logs.
 - Not verified: the repository and Drive/Colab contents were not read directly (only via logs);
   remote claude/* and data/* branches were taken from PR records, not diffed.
+
+## 2026-12-03 — Progress update
+- Asked: current project status.
+- Did: read STATUS, DECISIONS, both logs, agentrelay context, CV and the PR lists. Summarized.
+  Updated the Big Data line in STATUS (ingestion milestone done; presentation Dec 8, final Dec 11).
+- Found: CV PR #10 still open since 11-28; a PR (Qwen / LLaVA step 9a) merged but not yet
+  mirrored to CV; no project activity recorded after 12-01. No record of Big Data analytics work.
+- Not verified: Drive/Colab state; whether ema_bn / adam_l2 / l1 6g reruns happened.
