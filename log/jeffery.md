@@ -191,3 +191,14 @@ Entries before 2026-11-12 are condensed from a private log.
 - Not verified: rendering in PowerPoint or Google Slides with the template's Montserrat fonts
   (checked with macOS Quick Look only). No per-epoch validation curves were plotted, because the
   history files are not in the repo.
+
+## 2026-12-03 — Deck revisions (in progress)
+- Asked: remove the three use-case boxes on slide 2 and add a sample of the new target; replace
+  the slide 3 chart with test-set accuracy. User clarified that only the final 6b and 6d models
+  are run on test; earlier models were for validation.
+- Did: slide 2 now shows two AAPL samples from the local March 2023 TAQ bars (labels 1 and 0;
+  the median comes from those ten days, footnoted). Accuracy script ready.
+- Found: test results in the repo are AUC only (6b). The Drive connector shows 6b
+  test_predictions.parquet for both horizons (about 90 MB each), but no 6d test outputs. STATUS
+  (11-27) says 6d test was not run.
+- Waiting: user downloads the 6b files; whether 6d was run on test somewhere.
