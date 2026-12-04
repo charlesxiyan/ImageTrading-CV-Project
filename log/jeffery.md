@@ -176,3 +176,18 @@ Entries before 2026-11-12 are condensed from a private log.
 - Found: CV PR #10 still open since 11-28; EC #20-#22 (Qwen / LLaVA step 9a) merged but not yet
   mirrored to CV; no project activity recorded after 12-01. No record of Big Data analytics work.
 - Not verified: Drive/Colab state; whether ema_bn / adam_l2 / l1 6g reruns happened.
+
+## 2026-12-03 — Three-slide deck
+- Asked: three slides on the NYU template, no cover: (1) chart-reading goal and the failure of
+  direction prediction, (2) switch to the volatility label (random walk with drift; uses in risk,
+  option pricing, market making), (3) one validation-loss chart covering all models.
+- Did: built the deck with python-pptx from the template's Title Only layout. Slide 3 is a dot plot
+  of 2023 validation log loss for 31 models (direction, 3a, 3b, 4a, 6b, 6d, 6f, 6g ensemble,
+  7b+, 9a VLMs), with the no-skill line at ln 2.
+- Found: 2a/3a/3b/4a tables report only log-loss gain over the prior. I converted with the prior
+  0.69305 (from the 6b table) for volatility and ln 2 for direction, so those values are within
+  about 0.0001. 9a numbers come from charles's log and use a 9,640-row subset; zero-shot values
+  are approximate. These caveats are footnoted on the slide.
+- Not verified: rendering in PowerPoint or Google Slides with the template's Montserrat fonts
+  (checked with macOS Quick Look only). No per-epoch validation curves were plotted, because the
+  history files are not in the repo.

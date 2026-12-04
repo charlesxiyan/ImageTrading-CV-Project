@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "aa379834-437f-4c2a-a7e0-34d4d68eefbf",
+  "kind": "note",
+  "at": "2026-12-04T01:50:29.025Z",
+  "task": "presentation-deck",
+  "agent": "jeffery",
+  "run": "manual",
+  "done": "Built 3-slide deck (problem, volatility fix, validation log loss of all models) on NYU template",
+  "evidence": [
+    "31-model dot plot; log loss from MindFlow result tables"
+  ],
+  "next": "User review; per-epoch curves need Drive history files",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}
