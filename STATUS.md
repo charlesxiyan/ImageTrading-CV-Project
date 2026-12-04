@@ -56,7 +56,8 @@ The same data is reused for a Big Data course project. Presentation Dec 10, repo
 
 - **Big Data course (jeffery):** Spark pipeline in its own private repository: WRDS JDBC
   ingestion, profiling, cleaning and 5-minute bars for 2023-03-06 to 03-17. Built and validated
-  (bars identical to the pandas pipeline); report ready. Due 2026-11-20.
+  (bars identical to the pandas pipeline). Report and code package prepared 2026-11-20 for the
+  ingestion milestone. Next Big Data milestones: presentation Dec 8, final Dec 11 (Spark analytics).
 
 ## Open questions
 - Does the WRDS license allow TAQ-derived bars on shared servers and Colab? Not yet confirmed.
