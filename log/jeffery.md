@@ -202,3 +202,13 @@ Entries before 2026-11-12 are condensed from a private log.
   test_predictions.parquet for both horizons (about 90 MB each), but no 6d test outputs. STATUS
   (11-27) says 6d test was not run.
 - Waiting: user downloads the 6b files; whether 6d was run on test somewhere.
+
+## 2026-12-07 — Memory sync
+- Asked: pull and update the project memory.
+- Did: pulled memory (now at Charles's 12-07 commit, after his history rewrite) and read the
+  new DECISIONS and log entries. Added a STATUS line covering: PR #10 merged, memory synced,
+  the local test/mock-wrds branch is still on old history, and where the deck stands.
+- Found: authorship rewrite on all EC/CV branches. Local clones must fetch and reset. My
+  test/mock-wrds working tree has uncommitted changes, so I did not reset it.
+- Not verified: whether the 6b test_predictions files have been downloaded (none in Downloads
+  on 12-04).
