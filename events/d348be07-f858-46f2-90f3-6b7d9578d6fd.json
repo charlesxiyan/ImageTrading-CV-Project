@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "d348be07-f858-46f2-90f3-6b7d9578d6fd",
+  "kind": "note",
+  "at": "2026-12-07T22:06:47.423Z",
+  "task": "memory-sync",
+  "agent": "jeffery",
+  "run": "manual",
+  "done": "Memory synced after Charles's 12-07 history rewrite; STATUS updated (PR #10 merged, deck status, local branch on old history)",
+  "evidence": [],
+  "next": "Rebase test/mock-wrds onto new main before pushing",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}
