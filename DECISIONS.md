@@ -66,3 +66,5 @@ check (`DataCheck/check_bar_coverage.py --archive`) before it is adjusted or bun
 - 2026-11-27: Charles: every upstream merge must also be mirrored into the CV repo (mirror PR).
 - 2026-11-27: Charles: every roadmap update must also refresh the local 心路历程 folder copy on his Mac.
 - 2026-11-28 Charles: every conclusion must weigh AUC AND log loss (paired intervals for both); 'tied' only when both are tied.
+
+- 2026-12-07 (Charles): every commit is authored as Charles (CharlesYan, GitHub noreply email), never "Claude". Old Claude-authored history was rewritten on all branches of upstream and CV; trailers kept.

@@ -456,3 +456,9 @@ Asked: redo the comparison experiments as a step-by-step argument (1 daily + pre
   LLaVA-OneVision 7B: zero-shot ~0.47/0.70; frozen probe 50k rows 0.667/0.643 (6d), 0.666/0.647 (6b); all worse than CNN. 0.5B ~same as 7B.
   Qwen2.5-VL-3B: zero-shot ~0.49/0.71; probe 50k 0.635/0.671; LoRA 50k 6d 0.671/0.639 (worse than pure_all), 6b 0.676/0.634 tied with final CNN on both (AUC -0.004 [-0.009,+0.001], ll +0.0015 [-0.0015,+0.0045]); still improving at epoch 3; ~7.8 h A100, 1.84M trainable / 3.76B total. Epochs chosen on val ll (slightly optimistic).
 - qwen.zip sits in Charles's local upstream checkout (contains per-row predictions): warned him not to commit it.
+
+## 2026-12-07 — commit authorship rewritten to Charles
+- Asked: commits authored "Claude <noreply@anthropic.com>" should be Charles's.
+- Did: git filter-repo mailmap (author+committer Claude -> CharlesYan noreply) on ALL branches of upstream and CV, force-pushed with lease. Messages and Co-Authored-By/Claude-Session trailers kept (Charles's choice). Trees on main identical before/after. Teammates' authors unchanged. Backup git bundles of the old history kept outside the repo.
+- Effect: every commit SHA from the first Claude commit on changed, including teammates' later commits and this memory branch. Every local clone must `git fetch` and reset its branches (and memory/) to origin. a PR (a teammate fork) is based on old main and needs a rebase.
+- Not verified: GitHub web merge commits lost their Verified signature (expected).
