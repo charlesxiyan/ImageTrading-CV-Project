@@ -212,3 +212,21 @@ Entries before 2026-11-12 are condensed from a private log.
   test/mock-wrds working tree has uncommitted changes, so I did not reset it.
 - Not verified: whether the 6b test_predictions files have been downloaded (none in Downloads
   on 12-04).
+
+## 2026-12-07 — 15-minute presentation deck and script
+- Asked: build a ~15-minute deck and speaker script from the roadmap (心路历程, full and short
+  versions), on the 3-slide deck's NYU template, using everything in memory, and meeting the
+  Big Data course's "Data sources" checklist (owner, public/private, size, storage, access,
+  approval, static/periodic/real time, velocity).
+- Done: 13 slides, no cover, in jeffery's local project/slides: question and paper; data sources
+  table (TAQ vs CRSP/Compustat); Spark pipeline, storage and velocity; direction null; volatility
+  pivot; first vol results vs HGB; missing volatility level (AAPL vs CRWD); final model on test
+  with val-vs-test slope chart; pure image; occlusion and probes; distillation and compact
+  images; risk use (IC, vol targeting, L-S fails); takeaways with multimodal LLM results.
+  English script in the notes and a markdown file: 2,110 words, about 14.5 min at 145 wpm.
+  Charts redrawn in English from roadmap numbers; CNN input pictures taken from the roadmap.
+  Passed the pptx validator; checked visually with Quick Look renders.
+- Not verified: the WRDS approval time for a new account (slide says our access was already
+  active and TAQ was checked in week 1); the ~2 TB figure for 2016-2025 trades is an
+  extrapolation of the 10-day Spark pilot rate (7.1 GB for 317M trades). Pure-image and
+  distilled models still have no test-set numbers, so those slides show validation 2023.
