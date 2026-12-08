@@ -329,3 +329,12 @@ Entries before 2026-11-12 are condensed from a private log.
   Slide 6: storage notes widened to full width. Slide 7: panel aligned with the chart and cut to
   its height. Validator passed; checked with a local approximate render, not in PowerPoint.
   Speaker notes not changed (slides 3-7 notes still mention removed content).
+- Later 2026-12-08: slide 15 (Analysis: What the CNN Uses) reworked in the tidy file at the
+  user's request: purple text panel removed; occlusion chart narrowed; the most-volatile-stock
+  pure_all input from slide 14 added on the right, with a leader line from each chart label to
+  its rows (from MindFlow/code/inside_cnn.py regions(): chart 0-234 = price bars 0-187 + volume
+  bars 188-234, stock EWSD 234-312, SPY EWSD 315-351, volume band 354-390, multi-day RV 393-423,
+  number strip 426-466; session-open line = grey marker column in the chart). Note added that
+  "Volume band and bars" blanks both volume parts. Validator passed; only slide 15 changed;
+  checked with the approximate local render. Previous tidy file backed up. Slide 15 notes not
+  changed (they still mention the linear probes that were on the removed panel).
