@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "6bc3df6f-a190-4692-99a8-b684abbce228",
+  "kind": "note",
+  "at": "2026-12-08T02:04:22.081Z",
+  "task": "presentation-deck",
+  "agent": "jeffery",
+  "run": "manual",
+  "done": "Rebuilt 15-min deck with ppt-master skill: volatility_15min_talk_v2.pptx, 13 slides verbatim, notes kept, vertical side dividers replaced by a tinted conclusion panel",
+  "evidence": [
+    "ppt-master final gate 13/13, beautify_inventory --verify passed"
+  ],
+  "next": "user opens v2 in PowerPoint and checks fonts",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}

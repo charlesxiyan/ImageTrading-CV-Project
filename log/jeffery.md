@@ -230,3 +230,18 @@ Entries before 2026-11-12 are condensed from a private log.
   active and TAQ was checked in week 1); the ~2 TB figure for 2016-2025 trades is an
   extrapolation of the 10-day Spark pilot rate (7.1 GB for 317M trades). Pure-image and
   distilled models still have no test-set numbers, so those slides show validation 2023.
+
+## 2026-12-07 — presentation deck rebuilt with the ppt-master skill
+- Asked: install the ppt-master skill and rebuild the 15-minute deck, without the vertical side
+  divider line that repeated on most slides.
+- Done: skill installed in the user's Claude skills folder. Rebuilt through its "beautify"
+  route: same 13 slides, same wording and order, same speaker notes, verbatim. Conclusions now
+  sit in a light-violet panel instead of beside a vertical rule; tables use horizontal rules
+  only; NYU logo bottom left, no top arcs. The three result charts and the CNN input pictures
+  are the same images as before. Saved as volatility_15min_talk_v2.pptx in jeffery's local
+  project/slides; the first version is kept.
+- Checked: skill quality gate 13/13 with no errors; its text check finds every source string on
+  its slide; notes on all 13 slides (2,149 words with timing lines); no tall thin shapes left.
+  Looked at Quick Look renders of the SVG pages, not of the PPTX in PowerPoint.
+- Not verified: rendering in PowerPoint itself (fonts Arial Black / Arial). Same open data
+  questions as the first version (WRDS approval time, the 2 TB estimate, validation-only rows).
