@@ -300,3 +300,7 @@ Entries before 2026-11-12 are condensed from a private log.
   18-slide export shape by shape; cover checked in a Quick Look render.
 - Note: the user's cover exists only in the PPTX. Re-exporting from the ppt-master SVGs would
   bring back the generated cover; merge again instead.
+- Later 2026-12-08: bilingual script written as markdown (volatility_15min_script_v3_ieee.md in
+  jeffery's local project/slides), generated from the final PPTX notes: contents table with
+  section and timing per slide, then per slide an English and a Chinese section. Text identical
+  to the speaker notes.
