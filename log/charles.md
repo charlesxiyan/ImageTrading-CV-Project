@@ -462,3 +462,9 @@ Asked: redo the comparison experiments as a step-by-step argument (1 daily + pre
 - Did: git filter-repo mailmap (author+committer Claude -> CharlesYan noreply) on ALL branches of upstream and CV, force-pushed with lease. Messages and Co-Authored-By/Claude-Session trailers kept (Charles's choice). Trees on main identical before/after. Teammates' authors unchanged. Backup git bundles of the old history kept outside the repo.
 - Effect: every commit SHA from the first Claude commit on changed, including teammates' later commits and this memory branch. Every local clone must `git fetch` and reset its branches (and memory/) to origin. a PR (a teammate fork) is based on old main and needs a rebase.
 - Not verified: GitHub web merge commits lost their Verified signature (expected).
+
+## 2026-12-08 — CV repo brought in line with the final report
+- Asked: make sure everything the final report uses is in this repo, and merge (no review needed).
+- Did: PR #11 (Step 6g) updated to run regularize_20261201_032453 (7 variants: ema_bn, adam_l2, l1, adamw_10, drop_75, seed_1, seed_2; replaces the partial 11-29 run) with the matching regularize.py / cells_regularize.py / notebook, merged. PR #12 adds Report/figures/ (make_samples.py, make_cnn_flow.py, make_progression.py), merged.
+- Found: 6d did not save the pure_all strip scales or number scaler; make_samples.py re-fits them on training windows with the same code, so its (d) panel may differ by a few pixels from what 6d saw.
+- Not verified: make_samples.py was run only with a stand-in torch package (no torch on this Mac); make_progression.py values are hand-copied from result tables.
