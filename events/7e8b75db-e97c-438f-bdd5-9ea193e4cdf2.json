@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "7e8b75db-e97c-438f-bdd5-9ea193e4cdf2",
+  "kind": "note",
+  "at": "2026-12-08T00:03:48.035Z",
+  "task": "presentation-deck",
+  "agent": "jeffery",
+  "run": "manual",
+  "done": "Built 13-slide ~15-min talk and English speaker script from the roadmap; includes BDAD data-sources slide",
+  "evidence": [
+    "project/slides/volatility_15min_talk.pptx; validator passed; 2,110-word script"
+  ],
+  "next": "User rehearses; add test-set numbers for pure-image/distilled models when run",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}
