@@ -338,3 +338,7 @@ Entries before 2026-11-12 are condensed from a private log.
   "Volume band and bars" blanks both volume parts. Validator passed; only slide 15 changed;
   checked with the approximate local render. Previous tidy file backed up. Slide 15 notes not
   changed (they still mention the linear probes that were on the removed panel).
+- Later 2026-12-08: the user's PowerPoint save (16:01) put the old slide 15 back in the tidy file;
+  slides 3-7 were unchanged. Re-applied the same slide 15 rework on top of that save; result is
+  shape-for-shape identical to the earlier version; validator passed; only slide 15 changed. The
+  user's 16:01 save is backed up under the ppt-master project backup folder.
