@@ -245,3 +245,23 @@ Entries before 2026-11-12 are condensed from a private log.
   Looked at Quick Look renders of the SVG pages, not of the PPTX in PowerPoint.
 - Not verified: rendering in PowerPoint itself (fonts Arial Black / Arial). Same open data
   questions as the first version (WRDS approval time, the 2 TB estimate, validation-only rows).
+
+## 2026-12-07 — deck restructured as an IEEE-style talk (19 slides)
+- Asked: apply the editor annotations (no ad-hoc slide titles, organise all slides in the
+  traditional paper format, add a separate cover; delete the extra footnotes on the data-sources
+  and pipeline slides) and stop following the "thinking journey" order of the source notes.
+- Done: 19 slides with section kickers: cover (no author line, per the user), I Introduction
+  (motivation; research questions RQ1-RQ4 and contributions), II Related Work, III Data
+  (sources, pipeline), IV Approach (problem formulation, image representation, models and
+  baselines), V Experimental Setup, VI Results (direction, volatility validation 2023, held-out
+  test 2024-25, picture-only), VII Analysis (occlusion and probes, size and speed), VIII
+  Discussion (applications), IX Conclusion (limitations, future work), References [1]-[14].
+  Both footnotes deleted; the experimental-setup slide carries the sessions, windows and
+  adjustment facts. New 19-page speaker script (~2,160 words, ~15 min). Saved as
+  volatility_15min_talk_v3_ieee.pptx and volatility_15min_script_v3_ieee.md in jeffery's local
+  project/slides; v1 and v2 kept.
+- Checked: skill quality gate 19/19, export postflight passed, notes on all 19 slides, no tall
+  thin shapes. Looked at Quick Look renders of the SVG pages only.
+- Not verified: the reference list was written from memory (authors, venues, years; Kronos
+  especially) and needs checking; rendering in PowerPoint itself. Same open data caveats (WRDS
+  approval time, 2 TB estimate, picture-only and distilled rows are validation 2023 only).
