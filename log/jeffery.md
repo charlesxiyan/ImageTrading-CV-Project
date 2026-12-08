@@ -322,3 +322,10 @@ Entries before 2026-11-12 are condensed from a private log.
   bundling; Spark (JDBC, bronze/silver/gold Parquet, DataFrame API) ran only on the 10-day pilot.
   Foundation models were zero-shot. 2,514 sessions = trading days, 775 securities = distinct
   PERMNOs ever in the universe.
+- Later 2026-12-08: layout tidied after the user's edits, saved as a new file
+  volatility_15min_talk_v3_ieee_tidy.pptx (user's file left as is). Slide 3: research questions
+  on one line each at 18 pt, spread down the page. Slide 4: one-line descriptions, rows spread.
+  Slide 5: emptied rows and two empty text boxes removed, table re-spaced with four rules.
+  Slide 6: storage notes widened to full width. Slide 7: panel aligned with the chart and cut to
+  its height. Validator passed; checked with a local approximate render, not in PowerPoint.
+  Speaker notes not changed (slides 3-7 notes still mention removed content).
