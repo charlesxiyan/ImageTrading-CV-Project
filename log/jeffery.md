@@ -265,3 +265,13 @@ Entries before 2026-11-12 are condensed from a private log.
 - Not verified: the reference list was written from memory (authors, venues, years; Kronos
   especially) and needs checking; rendering in PowerPoint itself. Same open data caveats (WRDS
   approval time, 2 TB estimate, picture-only and distilled rows are validation 2023 only).
+
+## 2026-12-07 — bilingual speaker notes on the IEEE-style deck
+- Asked: put each slide's script in the speaker notes in both English and Chinese.
+- Done: every slide's notes now hold the English script under 【English】 and a Chinese
+  translation under 【中文】, after the timing line. Re-exported over
+  volatility_15min_talk_v3_ieee.pptx; the script file volatility_15min_script_v3_ieee.md is
+  bilingual too. Slides themselves unchanged (English only).
+- Checked: export postflight passed; both labels present in the notes of all 19 slides.
+- Not verified: the Chinese is a direct translation, not reviewed by a native reader for
+  wording; timings still refer to the English delivery.
