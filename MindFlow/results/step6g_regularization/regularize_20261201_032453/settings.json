@@ -28,8 +28,16 @@
     "min_bars": 60
   },
   "variants": {
-    "ema": {
-      "ema": 0.9995
+    "ema_bn": {
+      "ema": 0.9995,
+      "ema_bn": true
+    },
+    "adam_l2": {
+      "optimizer": "adam",
+      "weight_decay": 0.0005
+    },
+    "l1": {
+      "l1": 1e-05
     },
     "adamw_10": {
       "optimizer": "adamw",
@@ -57,5 +65,5 @@
   ],
   "step6d": "pure_20261127_023749",
   "step6b": "final_20261125_222625",
-  "regularize": "2026-11-29.1"
+  "regularize": "2026-12-01.1"
 }
