@@ -304,3 +304,21 @@ Entries before 2026-11-12 are condensed from a private log.
   jeffery's local project/slides), generated from the final PPTX notes: contents table with
   section and timing per slide, then per slide an English and a Chinese section. Text identical
   to the speaker notes.
+
+## 2026-12-08 — user's own edits to the deck reviewed (no changes made); five questions answered
+- Asked: summarise the edits the user made to volatility_15min_talk_v3_ieee.pptx without changing
+  it, and answer: what the volatility band is, how the data pipeline works, which page-9 models
+  are ours vs baselines, what "sessions" and "securities" mean, and whether the MLP result means
+  pictures add nothing.
+- Found (diff against the last delivered file): right panels removed on slides 3, 4, 6; the
+  caption and the per-stock-median bullet removed on slide 7; three rows emptied on slide 5
+  (Public?, Access & permission, Static/periodic/live) whose rule lines and two empty text boxes
+  remain, leaving blank bands. Speaker notes unchanged, so notes on slides 3-7 still describe the
+  removed content. Did not edit the file.
+- Answers checked against code: the band is the stock's own EWSD (exponentially weighted std of
+  5-min log returns, fixed log scale fitted on training windows), not SPY; SPY gets its own band
+  only in the pure-image picture. Full 2016-2025 bars come from charles's Python pipeline with
+  aggregation SQL run on WRDS PostgreSQL (raw trades never leave WRDS), then local adjustment and
+  bundling; Spark (JDBC, bronze/silver/gold Parquet, DataFrame API) ran only on the 10-day pilot.
+  Foundation models were zero-shot. 2,514 sessions = trading days, 775 securities = distinct
+  PERMNOs ever in the universe.
