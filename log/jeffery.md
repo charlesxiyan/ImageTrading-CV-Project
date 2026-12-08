@@ -275,3 +275,28 @@ Entries before 2026-11-12 are condensed from a private log.
 - Checked: export postflight passed; both labels present in the notes of all 19 slides.
 - Not verified: the Chinese is a direct translation, not reviewed by a native reader for
   wording; timings still refer to the English delivery.
+
+## 2026-12-08 — distillation slide cut; user's own cover kept (IEEE-style deck, 18 slides)
+- Asked (1): the talk is too long; delete the distillation part, slide 16 "Analysis: Model Size
+  and Speed". Also asked how the image models compare with numbers-only models and where the
+  advantage is.
+- Done (1): slide 16 removed; later slides renumbered (Discussion 16, Conclusion 17, References
+  18). Distillation also removed where mentioned: RQ4 now "What does the CNN look at?",
+  contribution 4 is the occlusion/probe analysis, related work keeps multimodal models only, the
+  models slide panel now says all models see the same 78 bars, conclusion and limitations /
+  future work mention the picture-only model only. Hinton dropped from the references; LLaVA,
+  Qwen2.5-VL, LoRA are now [11]-[13]. Bilingual notes updated; planned time about 14 min.
+- Answered from memory (no new runs): vs numbers-only models, final CNN ties HGB43 at 5 min on
+  test, HGB +0.0023 at 60 min; beats the MLP on the same 43 numbers by +0.0014/+0.0011
+  (significant); pure image ties HGB43 on val 2023 (0.6894) with lower log loss 0.6278 vs
+  0.6287. Not found in memory: whether that log-loss gap vs HGB is significant.
+- Asked (2): redo the changes but keep the cover the user made. The user had saved the deck in
+  PowerPoint over the 18-slide file: their new cover (twice, identical) plus the old 19 pages.
+- Done (2): rebuilt from the user's saved file: kept their cover once, dropped the duplicate
+  and the distillation slide, swapped in the five changed slides from the 18-slide export, and
+  set all notes from the current script. Cover notes had text from another project (GPU
+  kernels); replaced with this talk's opening in English and Chinese. User's saved file backed up
+  under the ppt-master project backup folder. Pptx validator passed; slides 2-18 match the
+  18-slide export shape by shape; cover checked in a Quick Look render.
+- Note: the user's cover exists only in the PPTX. Re-exporting from the ppt-master SVGs would
+  bring back the generated cover; merge again instead.
