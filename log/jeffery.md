@@ -347,3 +347,9 @@ Entries before 2026-11-12 are condensed from a private log.
   windows, 16.7M kept in the v4 bundle (stride 6); final model step 6b uses stride 12, 300k random
   train windows, 802,160 validation rows (2023, 241 days), 1,522,588 test rows (2024-25, 485 days),
   read from final_table.csv / test_table.csv on origin/main. Images are rendered on the fly, not stored.
+- Later 2026-12-08: Q&A, no files changed. User asked why ViT (slide 12) was not used. From records:
+  3a vol 5 min ViT 0.6617 vs CNN 0.6600 (paired bootstrap "better", +0.0017); 60 min ViT 0.645 vs
+  CNN 0.648 (charles log 11-24; significance not recorded); direction 2a ViT worse in 2 cells, tied 2.
+  ViT first collapsed (AUC 0.500) and needed an init/warmup fix on 11-23; step 4a was already running
+  with the CNN when the fixed ViT results arrived. No recorded decision explicitly choosing CNN over ViT;
+  reasons given to the user are reconstructed from logs and result files.

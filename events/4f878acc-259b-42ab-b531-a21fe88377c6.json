@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "4f878acc-259b-42ab-b531-a21fe88377c6",
+  "kind": "note",
+  "at": "2026-12-09T00:38:55.736Z",
+  "task": "presentation-deck",
+  "agent": "jeffery",
+  "run": "manual",
+  "done": "Answered why CNN not ViT: ViT +0.0017 at 5 min, -0.003 at 60 min, collapsed before fix; no explicit decision recorded",
+  "evidence": [],
+  "next": "",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}
