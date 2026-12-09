@@ -342,3 +342,8 @@ Entries before 2026-11-12 are condensed from a private log.
   slides 3-7 were unchanged. Re-applied the same slide 15 rework on top of that save; result is
   shape-for-shape identical to the earlier version; validator passed; only slide 15 changed. The
   user's 16:01 save is backed up under the ppt-master project backup folder.
+- Later 2026-12-08: Q&A only, no files changed. Explained "window" (78 five-minute bars ending at
+  decision bar t = one chart image = one sample) and how many charts exist: 100.3M candidate
+  windows, 16.7M kept in the v4 bundle (stride 6); final model step 6b uses stride 12, 300k random
+  train windows, 802,160 validation rows (2023, 241 days), 1,522,588 test rows (2024-25, 485 days),
+  read from final_table.csv / test_table.csv on origin/main. Images are rendered on the fly, not stored.
