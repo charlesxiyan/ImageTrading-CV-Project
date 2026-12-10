@@ -353,3 +353,9 @@ Entries before 2026-11-12 are condensed from a private log.
   ViT first collapsed (AUC 0.500) and needed an init/warmup fix on 11-23; step 4a was already running
   with the CNN when the fixed ViT results arrived. No recorded decision explicitly choosing CNN over ViT;
   reasons given to the user are reconstructed from logs and result files.
+- 2026-12-10: Q&A, no files changed. User asked how shared memory is organised and compared it with
+  SpineCodex (subtask-tree context compilation, arXiv 2610.37224). Findings: our memory is linear logs +
+  STATUS snapshot + flat index; session-start hook prints ~32 KB (STATUS 110 lines, over the 60-line
+  rule); nothing designed for prompt cache. Spine is in-run only (no cross-session/cross-person memory).
+  Proposed, not done: task-tree STATUS (only open tasks expanded) and a trimmed, cache-friendly hook
+  output; needs charles's agreement because it changes shared files. Paper read only partly (first ~40%).
