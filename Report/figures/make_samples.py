@@ -104,9 +104,9 @@ def plot(window, original, baseline, pure, out):
             b.text(243, (y0 + y1) / 2, lab, fontsize=4.6, va="center")
 
     show(gs[:, 1], original, "(b) Original\n234$\\times$234", [])
-    show(gs[:, 2], baseline, "(c) Final baseline\n312$\\times$234", [(0, 233, "chart\n+ volume"), (234, 311, "EWSD")])
-    show(gs[:, 3], pure, "(d) Pure image\n466$\\times$234",
-         [(0, 233, "chart"), (234, 311, "EWSD"), (315, 350, "SPY"), (354, 389, "volume"), (393, 422, "RV"),
+    show(gs[:, 2], baseline, "(c) Fusion CNN\n312$\\times$234", [(0, 233, "chart\n+ volume"), (234, 311, "vol. band")])
+    show(gs[:, 3], pure, "(d) Full canvas\n466$\\times$234",
+         [(0, 233, "chart"), (234, 311, "vol. band"), (315, 350, "SPY"), (354, 389, "volume"), (393, 422, "RV"),
           (426, 465, "43 nums")])
     fig.savefig(out, bbox_inches="tight")
 
