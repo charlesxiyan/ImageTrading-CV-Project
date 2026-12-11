@@ -359,3 +359,15 @@ Entries before 2026-11-12 are condensed from a private log.
   rule); nothing designed for prompt cache. Spine is in-run only (no cross-session/cross-person memory).
   Proposed, not done: task-tree STATUS (only open tasks expanded) and a trimmed, cache-friendly hook
   output; needs charles's agreement because it changes shared files. Paper read only partly (first ~40%).
+- 2026-12-11: Asked for the Big Data (BDAD) final report, built from the final 18-slide deck and
+  the earlier ingestion report, focused on the slides. Wrote a 9-page LaTeX report (8 pages of body
+  plus references) in jeffery's local BDAD folder, not in this repository and not pushed to Overleaf.
+  Sections: intro/RQs, related work, data (Spark bronze/silver/gold pilot, CRSP reconciliation,
+  WRDS-side aggregation for 2016-2025), targets and image representation, models/setup, results
+  (direction, validation, test 2024-25, pure image), occlusion, applications, conclusion.
+  Numbers come from the deck; the application numbers (IC 0.129, vol of daily vol 1.18 -> 0.48,
+  60-min drawdown 19.1% -> 10.2%, Sharpe 0.95 -> 0.56) were checked against step 6c takeaways on
+  origin/main. The report says plainly that Spark ran only on the 10-day pilot (the deck's slide 3
+  notes say "Spark pipeline to 16.7 M windows", which overstates it). Not verified: the deck's other
+  numbers were not re-checked against result files in this turn; the report has not been seen
+  in Overleaf.
