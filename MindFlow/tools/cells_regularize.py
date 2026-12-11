@@ -7,8 +7,8 @@ def regularize_cells():
                 "regularization still lower its log loss or raise its AUC?", """
 Step 6d's `pure_all` CNN (776,450 parameters, Adam 1e-5, no weight decay, head dropout 0.5, early stopping on
 log loss) reaches AUC 0.6894 and log loss 0.6278 on validation 2023, the same as HGB 43. Its validation loss is lowest
-at epoch 2–3 and the held-out years are not worse, so there is little overfitting to remove. Distillation, itself a
-strong regularizer, did help the small student. Each variant changes one thing in Step 6d's training rule:
+at epoch 2–3 and the held-out years are not worse, so there is little overfitting to remove.
+Each variant changes one thing in Step 6d's training rule:
 
 | variant | change | expectation |
 |---|---|---|

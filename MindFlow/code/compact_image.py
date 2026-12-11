@@ -5,7 +5,7 @@ Every variant shows exactly what Step 6d's `pure_all` shows (chart with session-
 band, volume band, four multi-day RV bars, the 43 numbers), on Step 6d's strip scales. Only the layout changes:
 
   quarter    pure_all, max-pooled 4 x 1 in height before the CNN (116 x 234): a quarter of the rows. Max pooling keeps
-             one-pixel lines. (The 7b+ half-height student lost nothing at 2 x 1.)
+             one-pixel lines.
   channels   the strips are stacked as channels instead of below the chart: 6 x 234 x 234 (chart, stock EWSD, SPY
              EWSD, volume, multi-day RV, numbers). Each strip is drawn on the full 234 rows, so one pixel column holds
              price, volatility and volume of the same bar.
