@@ -371,3 +371,16 @@ Entries before 2026-11-12 are condensed from a private log.
   notes say "Spark pipeline to 16.7 M windows", which overstates it). Not verified: the deck's other
   numbers were not re-checked against result files in this turn; the report has not been seen
   in Overleaf.
+- 2026-12-11 (later): BDAD code submission package, built in jeffery's local BDAD folder (not in this
+  repository). Contents: the Spark ingestion code exactly as submitted plus validate.py and the table
+  generator; the pandas reference scripts (build_dynamic_universe, build_taq_symbol_map, taq_bars,
+  validate_*, examples); DataDownload, DataCheck, PriceAdjustment, Pipeline, the bundle builder, MindFlow
+  and Report/figures exported from origin/main; the report source and new figure scripts. Removed agent
+  files and replaced the three "CLAUDE.md" docstring references with docs/price_adjustment_policy.md.
+  Notebooks were regenerated with build_notebooks.py: the committed ones were stale (overview table
+  lacked 6g). Found and fixed in the BDAD report: the occlusion figure's "volume band and bars" row was
+  only mean:chart_volume (now two rows, from step 8a run inside_20261127_215355, copied from Drive into
+  the package), and the label figure's 9.8 bp median is over the ten pilot days, not training.
+  Checks: Spark unit tests 5/5; all 91 .py files compile; make_labels.py output equals the report figure
+  pixel for pixel; val_auc regenerated from step 3a/3b tables. Not verified: make_chart_inputs.py was run
+  only on the synthetic bundle; the VIXY download command in the README is inferred, not confirmed.
