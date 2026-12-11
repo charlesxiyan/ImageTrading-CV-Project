@@ -22,7 +22,6 @@ identical rows for every model. Every model reports its parameter count (HGB: tr
 | 6g | Does the pure-image CNN overfit, and does stronger regularization help? | `Step6g_Regularization` | Step 6d's `pure_all` retrained with one change each: weight EMA (BatchNorm recomputed), Adam + L2, L1, AdamW (decoupled decay 10), dropout 0.75, two more seeds (seed ensemble `ens5`); eval-mode loss on a fixed training subset every epoch (generalization gap, learning curves); paired with 6d, 6b and HGB 43 |
 | 7b | Can a much smaller model do as well? | `Step7b_Distillation` | small CNN, half-height CNN and numbers-only MLP students, trained on labels or distilled from the 6b final CNN; AUC, parameters, GPU speed |
 | 7b+ | The same for the pure-image model | `Step7b_plus_Pure_Image_Distillation` | small, half-height and tiny pure-image CNN students distilled from the 6d `pure_all` CNN |
-| 7d | Can the models score every stock live, inside one 5-minute bar? | `Step7d_Inference_Latency` | Fixed 6b / 6d / 7b / 7b+ models on 200 real 2023 decision bars (all stocks with a full window): end-to-end time to compute the 43 numbers, draw every picture (one core and a process pool) and score, on CPU and GPU (CUDA fp32 / bf16 or Apple MPS); median and 99th percentile vs a 1 s budget; no training |
 | 8a | What did the pure-image CNN learn? | `Step8a_Inside_Pure_CNN` | Fixed Step 6d models on 2023 pictures: region / time / number-strip occlusion, activation × weight and channel ablation, Grad-CAM and gradient × input, linear probing of the 43 numbers; no training |
 
 ## Running on Colab
@@ -47,7 +46,6 @@ identical rows for every model. Every model reports its parameter count (HGB: tr
 - `pure_image.py` pure-image pictures (the numbers drawn on fixed scales) and their CNN (Step 6d)
 - `distill.py`, `pure_distill.py` knowledge distillation into small students (Steps 7b, 7b+)
 - `efficiency.py` parameter size and GPU speed measurement used by Steps 7b and 7b+
-- `latency.py` end-to-end inference latency per bar: snapshots, numbers, picture drawing (process pool), CPU / GPU forward passes (Step 7d)
 - `inside_cnn.py` what the pure-image CNN uses: occlusion, activation × weight, saliency, probing (Step 8a)
 - `regularize.py` regularization variants of the pure-image CNN, eval-mode training loss, generalization gap (Step 6g); on a CPU node (no GPU) `--set ALLOW_CPU=True` finishes sections 5-8 of a run whose variants are all trained
 - `mindflow.py` shared setup, run discovery, parameter tables, summary figure
