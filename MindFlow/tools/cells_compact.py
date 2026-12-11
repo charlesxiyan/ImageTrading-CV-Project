@@ -13,7 +13,7 @@ changes:
 | variant | CNN input | what changes |
 |---|---|---|
 | `pure_all` (6d, reference) | 1 × 466 × 234 | strips stacked under the chart |
-| `quarter` | 1 × 116 × 234 | 4 × 1 max pool in height first (max keeps one-pixel lines); the 7b+ half-height student lost nothing at 2 × 1 |
+| `quarter` | 1 × 116 × 234 | 4 × 1 max pool in height first (max keeps one-pixel lines) |
 | `channels` | 6 × 234 × 234 | each strip drawn on the full 234 rows and stacked as a channel: one pixel column holds price, volatility and volume of the same bar |
 | `filled` | 1 × 466 × 234 | grey under each bar's close, band bars 3 pixels wide: more lit pixels, same information |
 | `compact` | 6 × 117 × 234 | `channels` with a 2 × 1 max pool in height: the smallest input |

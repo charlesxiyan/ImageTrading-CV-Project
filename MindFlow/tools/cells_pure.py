@@ -5,8 +5,7 @@ from cells import code, header, md, setup
 def pure_cells(step="6d", horizons="[1]", variants='["pure_key", "pure_all"]'):
     intro = "" if step == "6d" else (
         "**Step 6e = Step 6d at 60 minutes.** Same code and pictures; the strip scales are fitted again on the same "
-        "training windows (identical to 6d's), the comparison is with Step 6b's and 4a's 60-minute scores. Run it after "
-        "Step 7b+. By default only `pure_all` (the full picture); add `pure_key` to `VARIANTS` for the key strips.\n\n")
+        "training windows (identical to 6d's), the comparison is with Step 6b's and 4a's 60-minute scores. By default only `pure_all` (the full picture); add `pure_key` to `VARIANTS` for the key strips.\n\n")
     c = [header(step, "A pure-image model" + (" at 60 minutes" if step != "6d" else ""), "The project started from one idea: can a machine read the chart the way a "
                 "trader does? The final model (6b) reaches HGB only with 43 numbers as a second input. If what those "
                 "numbers know is drawn into the picture instead, can a CNN that sees nothing but the picture do as well?", """

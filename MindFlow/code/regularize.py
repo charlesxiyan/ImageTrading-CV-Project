@@ -1,8 +1,7 @@
 """Step 6g: regularization ablation on Step 6d's pure-image CNN (`pure_all`).
 
-The model shows little overfitting (validation loss is lowest at epoch 2-3, test is not worse than validation), and
-distillation (a form of regularization) helped the small student. Does stronger regularization lower log loss or
-raise AUC on the same picture and rows? Each variant changes one thing in Step 6d's training rule:
+The model shows little overfitting (validation loss is lowest at epoch 2-3, test is not worse than validation).
+Does stronger regularization lower log loss or raise AUC on the same picture and rows? Each variant changes one thing in Step 6d's training rule:
 
   ema          exponential moving average of the weights (decay 0.9995), used for early stopping and scoring.
                First run (2026-11-29): AUC fine but log loss 0.73 (worse than a constant). The EMA also averaged the
