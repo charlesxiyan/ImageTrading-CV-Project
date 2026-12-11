@@ -384,3 +384,7 @@ Entries before 2026-11-12 are condensed from a private log.
   Checks: Spark unit tests 5/5; all 91 .py files compile; make_labels.py output equals the report figure
   pixel for pixel; val_auc regenerated from step 3a/3b tables. Not verified: make_chart_inputs.py was run
   only on the synthetic bundle; the VIXY download command in the README is inferred, not confirmed.
+  Smoke test afterwards: MINDFLOW_LOCAL_TEST=1 MindFlow/tools/smoke.py ran every notebook on the
+  synthetic bundle without error (needs transformers, nbformat, nbclient, ipykernel beyond
+  requirements-colab.txt). Package zipped (2.9 MB, 256 files); the extracted zip has no agent files
+  and no personal paths. Full Colab runs on real data were not re-executed.
