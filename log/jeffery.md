@@ -406,3 +406,16 @@ Entries before 2026-11-12 are condensed from a private log.
   the Fusion CNN under "+ MA" but it has no MA; the agent-log appendix covers charles's agent only, to
   2026-12-06; the two contribution paragraphs are nearly identical. Page length estimated with a stand-in
   IEEE class (real IEEEtran not installed): body ends about a third into page 9, so about 8.3 pages.
+- 2026-12-11 (late night): Asked what is wrong with the trimmed submission repository. It is a new GitHub
+  repo created 2026-12-12 04:03 UTC at the same URL (main force-updated, 47 commits; PR numbering restarted
+  at #1). Read only; nothing pushed. Good: README now maps report sections to code and results, says no data
+  is included, and gives reproduction steps; links resolve; MindFlow notebooks equal build_notebooks output;
+  no 6f/6g leftovers; no data files or personal info in the main tree; Report/figures scripts run.
+  Problems: `wrds` is imported by DataDownload/DataCheck scripts but is in no requirements file (2 of 68
+  tests error without it); step 8a run inside_20261127_215355 (source of the report's occlusion log-loss
+  numbers) is still missing, main has only 063450; the kurtosis/autocorrelation numbers in the report still
+  have no source; the report still has no repository link; commit metadata on main (2 commits) and memory
+  (52 commits) shows jeffery's old school email; the public memory branch logs mention the Big Data course
+  reuse; old merge messages cite PR #17-#19 that do not exist in the new repo; executed notebooks under the
+  earlier-exploration folders contain plots of real (normalized) price paths. Local clone's main still holds
+  the old history.
