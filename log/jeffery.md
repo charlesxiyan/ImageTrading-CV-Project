@@ -388,3 +388,9 @@ Entries before 2026-11-12 are condensed from a private log.
   synthetic bundle without error (needs transformers, nbformat, nbclient, ipykernel beyond
   requirements-colab.txt). Package zipped (2.9 MB, 256 files); the extracted zip has no agent files
   and no personal paths. Full Colab runs on real data were not re-executed.
+- 2026-12-11 (evening): Asked where the latest CV final report is. It is charles's Overleaf project
+  "CV - Final Report" (IEEE conference class), shared on 2026-12-07; it is not in this repository or
+  on Drive. Cloned it locally (outside this repository) to read; nothing edited or pushed. Last commit
+  2026-12-11 00:50 ET by charles (knowledge distillation removed). Not compiled locally: TinyTeX lacks
+  IEEEtran.cls and tlmgr needs a self-update first. Noticed: author line spells "Jeffrey"; the
+  appendix agent log covers charles's agent only, up to 2026-12-06.
