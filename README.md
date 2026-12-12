@@ -4,7 +4,7 @@ Chart-image models for five-minute US equity bars, and the data pipeline that fe
 Code and documentation only: data, prepared samples, run artifacts and model weights stay
 local and are ignored by git.
 
-This repository mirrors the code and results of ImageTrading-CV-Project. Rules for both people and their
+Rules for both people and their
 Claude Code sessions are in `CLAUDE.md`, and shared project state is on the `memory` branch (`memory/`).
 The universe builder that used to sit at the root is now `DataDownload/build_dynamic_universe.py`;
 its documentation is in `DATA_PIPELINE.md` ("Dynamic US equity universe").

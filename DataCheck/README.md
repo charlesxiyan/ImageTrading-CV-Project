@@ -19,8 +19,8 @@ python DataCheck/check_bar_coverage.py --archive --root ~/"Market Data/US Equity
 python DataCheck/check_sale_conditions.py --date 2023-01-09 --symbols JPM KO AAPL MSFT SPY --detail
 ```
 
-[DATA_REVIEW_2026-11-19.md](DATA_REVIEW_2026-11-19.md) is the review that found the policy version 1 defect.
-[ODD_LOT_PRICES_2026-11-20.md](ODD_LOT_PRICES_2026-11-20.md) is the one that found the policy version 3 price defect.
+`check_sale_conditions.py` shows the policy version 1 defect (blank sale conditions dropped), and
+`check_bar_coverage.py --archive` the policy version 3 price defect (TRF odd lots setting bar highs and lows).
 
 **v1 archive measured on 2026-11-20 with `--archive`.** One session per year; the table gives the median share of CRSP volume kept.
 

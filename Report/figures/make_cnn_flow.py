@@ -6,12 +6,12 @@ import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import Polygon, Circle
 plt.rcParams.update({"font.family":"sans-serif","font.sans-serif":["Arial","Helvetica","DejaVu Sans"]})
-EC="#2e1a47"
+EDGE="#2e1a47"
 def cuboid(ax,x,y,fw,h,dx,dy,front,side,top):
     # front face bottom-left (x,y)
-    ax.add_patch(Polygon([(x,y),(x+fw,y),(x+fw,y+h),(x,y+h)],fc=front,ec=EC,lw=1))
-    ax.add_patch(Polygon([(x+fw,y),(x+fw+dx,y+dy),(x+fw+dx,y+h+dy),(x+fw,y+h)],fc=side,ec=EC,lw=1))
-    ax.add_patch(Polygon([(x,y+h),(x+fw,y+h),(x+fw+dx,y+h+dy),(x+dx,y+h+dy)],fc=top,ec=EC,lw=1))
+    ax.add_patch(Polygon([(x,y),(x+fw,y),(x+fw,y+h),(x,y+h)],fc=front,ec=EDGE,lw=1))
+    ax.add_patch(Polygon([(x+fw,y),(x+fw+dx,y+dy),(x+fw+dx,y+h+dy),(x+fw,y+h)],fc=side,ec=EDGE,lw=1))
+    ax.add_patch(Polygon([(x,y+h),(x+fw,y+h),(x+fw+dx,y+h+dy),(x+dx,y+h+dy)],fc=top,ec=EDGE,lw=1))
 fig=plt.figure(figsize=(15.6,3.6)); ax=fig.add_axes([0,0,1,1]); ax.set_xlim(0,15.6); ax.set_ylim(0,3.6); ax.axis("off")
 cy=2.2  # vertical centre of blocks
 D=(1.05,0.75)  # perspective offset for the 78 width columns (input 234 -> larger)
@@ -32,12 +32,12 @@ for x,fw,h,s,c,t,sh in items:
     ax.text(xc,0.6,t,ha="center",fontsize=21,weight="bold"); ax.text(xc,0.05,sh,ha="center",fontsize=18,color="#444")
     ends.append((x,x+fw+dx))
 # vector
-vx=12.45; ax.add_patch(Polygon([(vx,cy-0.85),(vx+0.18,cy-0.85),(vx+0.18,cy+0.85),(vx,cy+0.85)],fc=P3,ec=EC,lw=1))
+vx=12.45; ax.add_patch(Polygon([(vx,cy-0.85),(vx+0.18,cy-0.85),(vx+0.18,cy+0.85),(vx,cy+0.85)],fc=P3,ec=EDGE,lw=1))
 ax.text(vx+0.09,0.6,"Vector",ha="center",fontsize=21,weight="bold"); ax.text(vx+0.09,0.05,"79,872",ha="center",fontsize=18,color="#444")
 # outputs
 ox=13.75
 for yy,lab in ((cy+0.3,"large"),(cy-0.3,"small")):
-    ax.add_patch(Circle((ox,yy),0.17,fc="#8a00e0",ec=EC,lw=1)); ax.text(ox+0.3,yy,lab,va="center",fontsize=19)
+    ax.add_patch(Circle((ox,yy),0.17,fc="#8a00e0",ec=EDGE,lw=1)); ax.text(ox+0.3,yy,lab,va="center",fontsize=19)
 ax.text(ox+0.35,0.6,"Output",ha="center",fontsize=21,weight="bold"); ax.text(ox+0.35,0.05,"P(large), P(small)",ha="center",fontsize=18,color="#444")
 starts=[e[0] for e in ends[1:]]+[vx,ox-0.25]; stops=[e[1] for e in ends]+[vx+0.18]
 labels=["5×3 conv","5×3 conv","5×3 conv","avg pool","flatten","linear"]

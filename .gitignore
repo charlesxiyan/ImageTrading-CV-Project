@@ -3,7 +3,6 @@ __pycache__/
 memory/
 .claude/settings.local.json
 
-# From ImageTrading-CV-Project
 # Python
 *.py[cod]
 .venv/

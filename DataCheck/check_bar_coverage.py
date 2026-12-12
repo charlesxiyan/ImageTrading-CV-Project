@@ -14,13 +14,13 @@ It answers four questions:
 4. Are the bar highs and lows clean? highest bar high / lowest bar low vs CRSP's daily high / low
    (archive layout only). Policy version 3 let odd lots reported to a FINRA TRF set bar prices, and a few
    print far from the market: in a 20-stock sample, 59 of 220 security-days had a day high or low more
-   than 1% away from CRSP's, none with policy version 4 (see ODD_LOT_PRICES_2026-11-20.md).
+   than 1% away from CRSP's, none with policy version 4.
 
 NASDAQ 100 membership is used as the Tape C (Nasdaq-listed) group, because NDX members must be
 Nasdaq-listed; the other group is mostly Tape A (NYSE-listed) with some Nasdaq names mixed in.
 In the archive the groups come from CRSP's primary exchange instead (Q = Nasdaq, else other), which is exact.
 With a tape-neutral trade filter the two groups keep a similar share of volume. Policy version 1
-kept about 55% for the NDX group and 11% for the rest in 2023 (see DATA_REVIEW_2026-11-19.md). In the
+kept about 55% for the NDX group and 11% for the rest in 2023. In the
 2016-2025 v1 archive the gap changes sign over time: in January 2016 Nasdaq names kept 27% against 77%,
 in June 2017 both about 77%, and from 2018 the other group kept 10-25% against 50-75%.
 
