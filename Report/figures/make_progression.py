@@ -1,7 +1,7 @@
 """AUC and log-loss progression figure of the final report (Fig. 4), validation 2023, vol_h1.
 
 Usage: python Report/figures/make_progression.py [out.pdf]
-Values are copied from the MindFlow result tables (Steps 4a, 6b, 6d, 6f, 6g); the dashed line is
+Values are copied from the MindFlow result tables (Steps 4a, 6b, 6d); the dashed line is
 GBT-43 (gradient-boosted trees on 43 features) (Step 6b).
 """
 import sys
@@ -12,9 +12,7 @@ rows=[("CNN, plain chart",0.6599,0.6418,"vol"),
 ("+ MA + 38 numbers (two inputs)",0.6848,0.6313,"vol"),
 ("+ multi-day RV (Fusion CNN)",0.6881,0.6297,"vol"),
 ("Canvas-K",0.6866,0.6292,"vol"),
-("Canvas-F",0.6894,0.6278,"vol"),
-("Canvas-F ×3 (seed ensemble)",0.6898,0.6276,"vol"),
-("Canvas-F, 6 channels, half height",0.6889,0.6288,"eff")]
+("Canvas-F",0.6894,0.6278,"vol")]
 col={"vol":"#1f6f78","eff":"#7fbcc0"}
 fig,axs=plt.subplots(1,2,figsize=(3.5,2.6),dpi=300,sharey=True,gridspec_kw={"wspace":0.08})
 y=list(range(len(rows)))[::-1]
