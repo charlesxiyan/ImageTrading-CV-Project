@@ -95,7 +95,7 @@ def validate(output):
         '`manifest.json` for the exact policy, sources, file checksums, and daily '
         'quality counts, and `data_quality_summary.json` for validation results.\n\n'
         'Source code and detailed documentation: '
-        '`INTRADAY_DEMO.md` in the ImageTrading-CV-Project repository.\n',
+        '`DataDownload/INTRADAY_DEMO.md` in the ImageTrading-CV-Project repository.\n',
         encoding='utf-8')
     print(json.dumps({k:v for k,v in summary.items() if not isinstance(v,(dict,list))},indent=2))
     print(f'Quality report: {path}')

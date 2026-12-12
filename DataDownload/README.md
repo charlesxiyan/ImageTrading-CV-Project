@@ -31,7 +31,7 @@ Versions 1 to 3 are wrong for model data:
 - version 2 dropped odd lots;
 - version 3 let odd lots set prices, and a few TRF odd lots print far from the market (AMZN at 181.22 against
   about 205 on 2025-06-02). One such bar rescales a whole chart image. Evidence:
-  `../DataCheck/ODD_LOT_PRICES_2026-11-20.md`.
+  `../DataCheck/check_bar_coverage.py --archive`.
 
 The evidence is in `../DataCheck/`. Check every new download there before using it.
 

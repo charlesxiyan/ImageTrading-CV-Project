@@ -55,7 +55,7 @@ def aggregate_sql(table, minutes):
     # Arca, ...), and WRDS stores a blank tr_scond as NULL. Policy version 1 required NOT NULL, which
     # dropped the regular trades of every non-Nasdaq-listed symbol (about 19% of JPM's session volume
     # kept against 84% of AAPL's). NULL is therefore read as blank.
-    # Evidence: DataCheck/DATA_REVIEW_2026-11-19.md.
+    # Evidence: DataCheck/check_sale_conditions.py.
     # Version 3 also admits odd lots ('I', under 100 shares). They are real trades at market prices;
     # excluding them removes half or more of the volume of high-priced names, and their share grew over
     # 2016-2025, so volume would not be comparable across stocks or years.
@@ -64,7 +64,7 @@ def aggregate_sql(table, minutes):
     # one such print in a 78-bar window rescales the whole chart. price_tier: 0 = round lot,
     # 1 = exchange odd lot, NULL = TRF odd lot. Each bar is priced by its lowest available tier, so
     # exchange odd lots only price a bar with no round lot (high-priced names), and TRF odd lots never do.
-    # Evidence: DataCheck/ODD_LOT_PRICES_2026-11-20.md.
+    # Evidence: DataCheck/check_bar_coverage.py --archive (bar high/low vs CRSP).
     return f'''WITH eligible AS (
         SELECT sym_root, coalesce(sym_suffix,'') AS sym_suffix,
             floor((extract(epoch FROM time_m)-34200)/{minutes * 60})::int AS bucket,
