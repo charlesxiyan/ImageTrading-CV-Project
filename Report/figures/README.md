@@ -6,7 +6,7 @@ Scripts that draw the figures of the final report that are not produced by a Min
 |---|---|---|
 | `make_samples.py` | Input samples (AAPL, 2023-06-01): the bars, the original 234 x 234 chart, the Fusion CNN picture (chart + volatility band) and the full canvas (`pure_all` in the code) | the MindFlow prepared data bundle |
 | `make_cnn_flow.py` | Flow of the chart CNN (block shapes, 776,450 parameters) | none |
-| `make_progression.py` | Validation AUC and log loss as information is added to the picture, and for the compact six-channel canvas | values from the MindFlow result tables |
+| `make_progression.py` | Validation AUC and log loss as information is added to the picture | values from the MindFlow result tables |
 
 ```
 python Report/figures/make_samples.py <prepared data dir> samples.pdf
