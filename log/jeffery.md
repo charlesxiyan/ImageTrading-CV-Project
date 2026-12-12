@@ -394,3 +394,15 @@ Entries before 2026-11-12 are condensed from a private log.
   2026-12-11 00:50 ET by charles (knowledge distillation removed). Not compiled locally: TinyTeX lacks
   IEEEtran.cls and tlmgr needs a self-update first. Noticed: author line spells "Jeffrey"; the
   appendix agent log covers charles's agent only, up to 2026-12-06.
+- 2026-12-11 (night): Asked to check the CV final report (charles's Overleaf, commit 30e3015) against
+  the course requirements. Read only; nothing edited. Checked numbers against MindFlow results on main:
+  Tables 2-6, test table, 6c IC, 6f, 6g and occlusion values match. Found: no code-repository link in
+  the report and the root README does not point to MindFlow (its "latest results" are the old 2023 H1
+  ones); the occlusion log-loss numbers come from step 8a run inside_20261127_215355, which is not in the
+  repo (main has 063450, AUC only); the return-distribution numbers (kurtosis 31.5, autocorrelations) have
+  no source in the repo; the held-out test text says the model ranking is unchanged, but GBT-38 and the
+  feature MLP swap places; "session-open line is the single most important element" is not true in
+  log loss for Canvas-F or in either metric for Canvas-K (price bars are larger); the ladder table lists
+  the Fusion CNN under "+ MA" but it has no MA; the agent-log appendix covers charles's agent only, to
+  2026-12-06; the two contribution paragraphs are nearly identical. Page length estimated with a stand-in
+  IEEE class (real IEEEtran not installed): body ends about a third into page 9, so about 8.3 pages.

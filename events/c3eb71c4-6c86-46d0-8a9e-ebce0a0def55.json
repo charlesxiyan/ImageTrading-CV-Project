@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "projectId": "11b6c5a5-966c-4ffa-a7bc-1db9e059d67a",
+  "id": "c3eb71c4-6c86-46d0-8a9e-ebce0a0def55",
+  "kind": "note",
+  "at": "2026-12-12T02:16:22.474Z",
+  "task": "cv-final-report",
+  "agent": "jeffery",
+  "run": "manual",
+  "done": "Checked CV final report against course requirements: numbers match results; gaps are repo link/README, step 8a run missing from repo, agent log covers charles only, contribution text, two wrong claims (test ranking, occlusion top element)",
+  "evidence": [],
+  "next": "user decides which fixes to make in charles's Overleaf",
+  "blocked": "",
+  "claim": "",
+  "value": ""
+}
